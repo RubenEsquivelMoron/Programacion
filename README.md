@@ -1,5 +1,12 @@
 # Programacion
 
+# Proyecto 1er trimestre
+
+| Ejercicio | Enlace |
+|-----------|--------|
+| En proceso... |  |
+
+
 # Ejercicios Tema 1
 
 | Ejercicio | Enlace |
@@ -123,12 +130,6 @@
 
 | Ejercicio | Enlace |
 |-----------|--------|
-| Ejercicio  | [Ver]() |
-
-# Ejercicios Tema 
-
-| Ejercicio | Enlace |
-|-----------|--------|
 | Ejercicio 1 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/e3d8ffa5ebef6b96d519913675a67cf321b82e9c/Tema%207/Ejercicio1.java) |
 | Ejercicio 2 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/e3d8ffa5ebef6b96d519913675a67cf321b82e9c/Tema%207/Ejercicio2.java) |
 | Ejercicio 3 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/e3d8ffa5ebef6b96d519913675a67cf321b82e9c/Tema%207/Ejercicio3.java) |
@@ -152,4 +153,6 @@
 | Ejercicio 22 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/e3d8ffa5ebef6b96d519913675a67cf321b82e9c/Tema%207/Ejercicio22.java) |
 | Ejercicio 23 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/e3d8ffa5ebef6b96d519913675a67cf321b82e9c/Tema%207/Ejercicio23.java) |
 | Ejercicio 24 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/e3d8ffa5ebef6b96d519913675a67cf321b82e9c/Tema%207/Ejercicio24.java) |
+
+
 
