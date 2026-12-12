@@ -4,7 +4,7 @@
 
 | Ejercicio | Enlace |
 |-----------|--------|
-| Ejercicio 1 | [Ver](./Tema%201/Ejercicio1.java)|
+| Ejercicio 1 | [Ver](./Tema%201/Ejercicio1.java) |
 | Ejercicio 2 | [Ver](./Tema%201/Ejercicio2.java) |
 | Ejercicio 3 | [Ver](./Tema%201/Ejercicio3.java) |
 | Ejercicio 4 | [Ver](./Tema%201/Ejercicio4.java) |
