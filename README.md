@@ -13,8 +13,8 @@
 
 # Ejercicios Tema 2
 
-| Ejercicio | Descripción | Enlace |
-|-----------|-------------|--------|
+| Ejercicio | Enlace |
+|-----------|--------|
 | Ejercicio 1 | [Ver ejercicio 1](./Tema%202/Ejercicio1.java) |
 | Ejercicio 2 | [Ver ejercicio 2](./Tema%202/Ejercicio2.java) |
 | Ejercicio 3 | [Ver ejercicio 3](./Tema%202/Ejercicio3.java) |
