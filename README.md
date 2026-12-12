@@ -96,6 +96,17 @@
 | Ejercicio 12 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/d98e1c099400cc3eb9fe9bf0e9f997d75ef3d588/Tema%205/Ejercicio12.java) |
 | Ejercicio 13 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/d98e1c099400cc3eb9fe9bf0e9f997d75ef3d588/Tema%205/Ejercicio13.java) |
 
+# Ejercicios adicionales Tema 5
+
+| Ejercicio | Enlace |
+|-----------|--------|
+| Ejercicio 1 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/452279e280ab4b3ae9847ebfc37e6ae3f4f0530e/Tema%205/Ejercicios_adicionales/Adicional1.java) |
+| Ejercicio 2 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/452279e280ab4b3ae9847ebfc37e6ae3f4f0530e/Tema%205/Ejercicios_adicionales/Adicional2.java) |
+| Ejercicio 3 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/452279e280ab4b3ae9847ebfc37e6ae3f4f0530e/Tema%205/Ejercicios_adicionales/Adicional3.java) |
+| Ejercicio 4 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/452279e280ab4b3ae9847ebfc37e6ae3f4f0530e/Tema%205/Ejercicios_adicionales/Adicional4.java) |
+| Ejercicio 5 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/452279e280ab4b3ae9847ebfc37e6ae3f4f0530e/Tema%205/Ejercicios_adicionales/Adicional5.java) |
+| Ejercicio 6 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/452279e280ab4b3ae9847ebfc37e6ae3f4f0530e/Tema%205/Ejercicios_adicionales/Adicional6.java) |
+
 
 
 # Ejercicios Tema 
