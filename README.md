@@ -26,7 +26,7 @@
 
 | Ejercicio | Enlace |
 |-----------|--------|
-| Ejercicio 1 (ppt1) | [Ver ejercicio 1]([./Tema%203/Ejercicio1.java](https://github.com/RubenEsquivelMoron/Programacion/blob/main/Tema%203/ppt1.java)) |
+| Ejercicio 1 (ppt1) | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/d6c717897613b997f10772ca7e17e0a333c7c7de/Tema%203/ppt1.java) |
 | Ejercicio 2 (ppt3) | [Ver ejercicio 2](./Tema%203/Ejercicio2.java) |
 | Ejercicio 3 (ppt4) | [Ver ejercicio 3](./Tema%203/Ejercicio3.java) |
 
