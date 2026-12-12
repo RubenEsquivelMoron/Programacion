@@ -52,13 +52,13 @@
 
 # Ejercicios Tema 4
 
-| Ejercicio | Descripción | Enlace |
-|-----------|-------------|--------|
-| Ejercicio 1 | Descripción del ejercicio 1 | [Ver ejercicio 1](./Tema%204/Ejercicio1.java) |
-| Ejercicio 2 | Descripción del ejercicio 2 | [Ver ejercicio 2](./Tema%204/Ejercicio2.java) |
-| Ejercicio 3 | Descripción del ejercicio 3 | [Ver ejercicio 3](./Tema%204/Ejercicio3.java) |
-| Ejercicio 4 | Descripción del ejercicio 4 | [Ver ejercicio 4](./Tema%204/Ejercicio4.java) |
-| Ejercicio 5 | Descripción del ejercicio 5 | [Ver ejercicio 5](./Tema%204/Ejercicio5.java) |
+| Ejercicio | Enlace |
+|-----------|--------|
+| Ejercicio 1 | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/c3edf99209642c576acc2077dbd877509dead033/Tema%204/Ejercicio1.java) |
+| Ejercicio 2 | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/c3edf99209642c576acc2077dbd877509dead033/Tema%204/Ejercicio2.java) |
+| Ejercicio 3 | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/c3edf99209642c576acc2077dbd877509dead033/Tema%204/Ejercicio3.java) |
+| Ejercicio 4 | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/c3edf99209642c576acc2077dbd877509dead033/Tema%204/Ejercicio4.java) |
+| Ejercicio 5 | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/c3edf99209642c576acc2077dbd877509dead033/Tema%204/Ejercicio5.java) |
 
 
 # Ejercicios Tema 5
