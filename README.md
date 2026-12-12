@@ -34,10 +34,10 @@
 
 | Ejercicio | Enlace |
 |-----------|--------|
-| Ejercicio 1 | [Ver ejercicio 1](./Tema%203/Ejercicio1.java) |
-| Ejercicio 2 | [Ver ejercicio 1](./Tema%203/Ejercicio1.java) |
-| Ejercicio 3 | [Ver ejercicio 1](./Tema%203/Ejercicio1.java) |
-| Ejercicio 4 | [Ver ejercicio 1](./Tema%203/Ejercicio1.java) |
+| Ejercicio 1 | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/9e95a8ce8cf38719df9531bdd71376a9feafcf88/Tema%203/Ejercicios_diapositiva14/ej1.java) |
+| Ejercicio 2 | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/9e95a8ce8cf38719df9531bdd71376a9feafcf88/Tema%203/Ejercicios_diapositiva14/ej2.java) |
+| Ejercicio 3 | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/9e95a8ce8cf38719df9531bdd71376a9feafcf88/Tema%203/Ejercicios_diapositiva14/ej3.java) |
+| Ejercicio 4 | [Ver ejercicio 1](https://github.com/RubenEsquivelMoron/Programacion/blob/9e95a8ce8cf38719df9531bdd71376a9feafcf88/Tema%203/Ejercicios_diapositiva14/ej4.java) |
 
 # Ejercicios adicionales Tema 3
 
