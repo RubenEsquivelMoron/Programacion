@@ -60,6 +60,23 @@
 | Ejercicio 4 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/c3edf99209642c576acc2077dbd877509dead033/Tema%204/Ejercicio4.java) |
 | Ejercicio 5 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/c3edf99209642c576acc2077dbd877509dead033/Tema%204/Ejercicio5.java) |
 
+# Ejercicios ppt Tema 4
+
+| Ejercicio | Enlace |
+|-----------|--------|
+| Ejercicio 1 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/7f1c82a32a335da9b99177cd2dc99666b97b749b/Tema%204/Ejercicios_PPT/ppt1.java) |
+| Ejercicio 2 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/7f1c82a32a335da9b99177cd2dc99666b97b749b/Tema%204/Ejercicios_PPT/ppt2.java) |
+| Ejercicio 3 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/7f1c82a32a335da9b99177cd2dc99666b97b749b/Tema%204/Ejercicios_PPT/ppt3.java) |
+| Ejercicio 4 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/7f1c82a32a335da9b99177cd2dc99666b97b749b/Tema%204/Ejercicios_PPT/ppt4.java) |
+
+# Ejercicios adicionales Tema 4
+
+| Ejercicio | Enlace |
+|-----------|--------|
+| Ejercicio 1 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/7f1c82a32a335da9b99177cd2dc99666b97b749b/Tema%204/Ejercicios_adicionales/Adicional1.java) |
+| Ejercicio 2 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/7f1c82a32a335da9b99177cd2dc99666b97b749b/Tema%204/Ejercicios_adicionales/Adicional2.java) |
+| Ejercicio 3 | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/7f1c82a32a335da9b99177cd2dc99666b97b749b/Tema%204/Ejercicios_adicionales/Adicional3.java) |
+
 
 # Ejercicios Tema 5
 
@@ -73,10 +90,9 @@
 
 
 
-# Ejercicios Tema 2
+# Ejercicios Tema 
 
 | Ejercicio | Enlace |
 |-----------|--------|
-
 | Ejercicio  | [Ver]() |
 
