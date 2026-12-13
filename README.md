@@ -4,7 +4,7 @@
 
 | Proyecto | Enlace |
 |-----------|--------|
-| Gestión de notas | [Ver]([./Tema%201/Ejercicio1.java](https://github.com/RubenEsquivelMoron/Programacion/blob/02a79d81273cbb5ed9617b4ee203f2337fc3c588/Proyecto/Proyecto_Ruben.java)) |
+| Gestión de notas | [Ver](https://github.com/RubenEsquivelMoron/Programacion/blob/b435af90e546242fd27318bf9c5616a509dd2b1d/Proyecto/Proyecto_Ruben.java) |
 
 
 # Ejercicios Tema 1
